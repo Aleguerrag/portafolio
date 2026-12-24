@@ -1,7 +1,7 @@
 # Product
 
 ## What it is
-Portafolio personal de Alejandro Guerra Gómez, comunicador social y periodista (Universidad Autónoma de Occidente, Cali), especializado en comunicación estratégica para organizaciones sociales, juventudes y derechos humanos en el Valle del Cauca y el Pacífico colombiano.
+Portafolio personal de Alejandro Guerra Gómez, comunicador social y periodista en formación (Universidad Autónoma de Occidente, Cali), especializado en comunicación estratégica para organizaciones sociales, juventudes y derechos humanos en el Valle del Cauca y el Pacífico colombiano.
 
 ## Audience and job
 Dos públicos con el mismo peso (confirmado por el usuario):
